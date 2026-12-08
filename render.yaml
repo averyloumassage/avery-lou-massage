@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: avery-lou-massage
+    env: static
+    buildCommand: ""
+    staticPublishPath: .
